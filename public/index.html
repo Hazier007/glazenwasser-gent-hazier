@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glazenwasser Gent — Uw Ruitenwasser in Gent en Omstreken</title>
+    <meta name="description" content="Glazenwasser Gent is uw specialist voor ruitenreiniging, gevelreclame, dakgoten, rolluiken en raamfolie in Gent en omstreken. Vraag een gratis offerte aan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --primary: #0066CC; --primary-dark: #004C99; --primary-light: #E6F0FF;
+            --accent: #00B4D8; --text: #1a1a2e; --text-light: #555;
+            --bg: #ffffff; --bg-alt: #f8f9fb; --radius: 12px;
+            --shadow: 0 4px 24px rgba(0,0,0,0.08); --shadow-lg: 0 12px 48px rgba(0,0,0,0.12);
+        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.06); padding: 0 2rem; height: 72px; display: flex; align-items: center; justify-content: space-between; }
+        .nav-logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); text-decoration: none; letter-spacing: -0.5px; }
+        .nav-links { display: flex; gap: 2rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--primary); }
+        .nav-cta { background: var(--primary); color: white !important; padding: 0.6rem 1.4rem; border-radius: 8px; font-weight: 600; transition: all 0.2s; }
+        .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }        .hero { min-height: 100vh; display: flex; align-items: center; background: linear-gradient(135deg, var(--primary-light) 0%, #fff 50%, #e0f7fa 100%); padding: 6rem 2rem 4rem; }
+        .hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .hero h1 { font-size: 3.2rem; font-weight: 800; line-height: 1.15; letter-spacing: -1px; margin-bottom: 1.2rem; }
+        .hero h1 span { color: var(--primary); }
+        .hero p { font-size: 1.15rem; color: var(--text-light); margin-bottom: 2rem; max-width: 480px; }
+        .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+        .btn-primary { background: var(--primary); color: white; padding: 1rem 2rem; border: none; border-radius: 10px; font-size: 1.05rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; transition: all 0.3s; box-shadow: 0 4px 16px rgba(0,102,204,0.3); }
+        .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,102,204,0.4); }
+        .btn-secondary { background: white; color: var(--primary); padding: 1rem 2rem; border: 2px solid var(--primary); border-radius: 10px; font-size: 1.05rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: all 0.3s; }
+        .btn-secondary:hover { background: var(--primary-light); }
+        .hero-visual { background: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80') center/cover no-repeat; border-radius: 24px; padding: 3rem; color: white; position: relative; overflow: hidden; box-shadow: var(--shadow-lg); min-height: 400px; display: flex; flex-direction: column; justify-content: flex-end; }
+        .hero-visual::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to top, rgba(0,50,100,0.85) 0%, rgba(0,50,100,0.4) 50%, rgba(0,50,100,0.1) 100%); }
+        .hero-visual .stat { position: relative; z-index: 1; margin-bottom: 1.5rem; }
+        .hero-visual .stat-number { font-size: 3rem; font-weight: 800; }
+        .hero-visual .stat-label { font-size: 1rem; opacity: 0.9; }
+        .trust-bar { background: var(--text); color: white; padding: 1.2rem 2rem; display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+        .trust-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500; }
+        section { padding: 5rem 2rem; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        .section-title { font-size: 2.2rem; font-weight: 800; text-align: center; margin-bottom: 0.5rem; letter-spacing: -0.5px; }
+        .section-subtitle { text-align: center; color: var(--text-light); font-size: 1.1rem; margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .service-card { background: white; border: 1px solid rgba(0,0,0,0.06); border-radius: var(--radius); padding: 2rem; transition: all 0.3s; position: relative; overflow: hidden; }
+        .service-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); border-color: var(--primary); }
+        .service-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .service-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .service-card p { color: var(--text-light); font-size: 0.95rem; }        .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+        .why-card { display: flex; gap: 1.2rem; padding: 1.5rem; background: var(--bg-alt); border-radius: var(--radius); transition: all 0.2s; }
+        .why-card:hover { background: var(--primary-light); }
+        .why-number { flex-shrink: 0; width: 48px; height: 48px; background: var(--primary); color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.2rem; }
+        .why-card h3 { font-weight: 700; margin-bottom: 0.3rem; }
+        .why-card p { color: var(--text-light); font-size: 0.9rem; }
+        .pricing-section { background: var(--bg-alt); }
+        .pricing-table { max-width: 700px; margin: 0 auto; background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+        .pricing-table table { width: 100%; border-collapse: collapse; }
+        .pricing-table th { background: var(--primary); color: white; padding: 1rem 1.5rem; text-align: left; font-weight: 600; }
+        .pricing-table td { padding: 1rem 1.5rem; border-bottom: 1px solid #f0f0f0; }
+        .pricing-table tr:last-child td { border-bottom: none; }
+        .pricing-table .price { font-weight: 700; color: var(--primary); }
+        .pricing-note { text-align: center; color: var(--text-light); margin-top: 1.5rem; font-size: 0.9rem; }
+        .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .review-card { background: white; border: 1px solid rgba(0,0,0,0.06); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+        .review-stars { color: #f59e0b; font-size: 1.2rem; margin-bottom: 0.5rem; }
+        .review-text { font-size: 0.95rem; color: var(--text-light); margin-bottom: 1rem; font-style: italic; }
+        .review-author { font-weight: 600; font-size: 0.9rem; }
+        .cta-section { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; text-align: center; }
+        .cta-section .section-title { color: white; }
+        .cta-section .section-subtitle { color: rgba(255,255,255,0.85); }
+        .cta-section .btn-primary { background: white; color: var(--primary); box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+        .cta-section .btn-primary:hover { background: #f0f0f0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .form-group { margin-bottom: 1.2rem; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 0.4rem; font-size: 0.9rem; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.8rem 1rem; border: 2px solid #e8e8e8; border-radius: 8px; font-size: 1rem; font-family: inherit; transition: border-color 0.2s; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }        .contact-info-block h3 { font-size: 1.4rem; margin-bottom: 1rem; }
+        .contact-detail { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; font-size: 1rem; }
+        .contact-detail .icon { width: 44px; height: 44px; background: var(--primary-light); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+        footer { background: var(--text); color: rgba(255,255,255,0.7); padding: 3rem 2rem 1.5rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; margin-bottom: 2rem; }
+        .footer-logo { font-weight: 800; font-size: 1.5rem; color: white; margin-bottom: 0.5rem; }
+        footer h4 { color: white; margin-bottom: 1rem; font-size: 0.95rem; }
+        footer a { color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s; }
+        footer a:hover { color: white; }
+        footer ul { list-style: none; }
+        footer li { margin-bottom: 0.5rem; }
+        .footer-bottom { text-align: center; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; }
+        .demo-banner { position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: linear-gradient(135deg, #1a1a2e, #2d2d5e); color: white; padding: 1rem 2rem; display: flex; align-items: center; justify-content: center; gap: 1.5rem; box-shadow: 0 -4px 24px rgba(0,0,0,0.2); }
+        .demo-banner p { font-size: 0.95rem; }
+        .demo-banner strong { color: #00B4D8; }
+        .demo-banner a { background: #00B4D8; color: white; padding: 0.5rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+        @media (max-width: 768px) {
+            .hero-inner { grid-template-columns: 1fr; text-align: center; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { margin-left: auto; margin-right: auto; }
+            .hero-buttons { justify-content: center; }
+            .hero-visual { min-height: 250px; }
+            .services-grid, .reviews-grid { grid-template-columns: 1fr; }
+            .why-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-inner { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+            .trust-bar { gap: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="demo-banner">
+    <p>Dit is een <strong>demo</strong> gebouwd door <strong>Hazier.be</strong> — Zo kan uw nieuwe website eruitzien.</p>
+    <a href="https://hazier.be">Meer info &rarr;</a>
+</div><nav>
+    <a href="#" class="nav-logo">Glazenwasser Gent</a>
+    <div class="nav-links">
+        <a href="#diensten">Diensten</a>
+        <a href="#prijzen">Prijzen</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-cta">Gratis Offerte</a>
+    </div>
+</nav>
+<section class="hero">
+    <div class="hero-inner">
+        <div>
+            <h1>Uw <span>glazenwasser</span> in Gent en omstreken</h1>
+            <p>Van ruitenreiniging tot raamfolie, van gevelreclame tot dakgoten — Glazenwasser Gent is uw totaalpartner voor helder glas en een stralende gevel. Professioneel, snel en altijd een streeploos resultaat.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Gratis Offerte Aanvragen &rarr;</a>
+                <a href="mailto:info@ruitenwasser.gent" class="btn-secondary">Mail ons direct</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="stat"><div class="stat-number">6</div><div class="stat-label">Diensten onder één dak</div></div>
+            <div class="stat"><div class="stat-number">Gent</div><div class="stat-label">En heel de regio</div></div>
+            <div class="stat"><div class="stat-number">100%</div><div class="stat-label">Streeploos resultaat</div></div>
+        </div>
+    </div>
+</section>
+<div class="trust-bar">
+    <div class="trust-item">&#10003; Verzekerd &amp; betrouwbaar</div>
+    <div class="trust-item">&#10003; Gratis offerte binnen 24u</div>
+    <div class="trust-item">&#10003; Actief in heel Groot-Gent</div>
+    <div class="trust-item">&#10003; Particulier &amp; zakelijk</div>
+</div><section id="diensten" style="background: var(--bg-alt);">
+    <div class="container">
+        <h2 class="section-title">Onze Diensten</h2>
+        <p class="section-subtitle">Meer dan alleen ramen wassen — uw totaalpartner voor glas, gevels en reclame in Gent.</p>
+        <div class="services-grid">
+            <div class="service-card"><div class="service-icon">&#128167;</div><h3>Ruitenreiniging</h3><p>Grondig wassen van alle soorten ramen en deuren met een streeploos resultaat. Particulier én zakelijk, van woning tot kantoorgebouw.</p></div>
+            <div class="service-card"><div class="service-icon">&#127978;</div><h3>Uithangborden &amp; Reclame</h3><p>Vuile gevelreclame maakt een slechte indruk. Wij reinigen uw uithangborden, lichtbakken en reclamepanelen zodat ze er weer als nieuw uitzien.</p></div>
+            <div class="service-card"><div class="service-icon">&#9748;</div><h3>Dakgoten Reinigen</h3><p>Verstopte dakgoten veroorzaken vochtproblemen. Wij reinigen en controleren uw goten grondig, zodat regenwater weer vrij kan afvloeien.</p></div>
+            <div class="service-card"><div class="service-icon">&#127856;</div><h3>Rolluiken Reinigen</h3><p>Rolluiken en zonwering verzamelen snel vuil. Wij maken ze grondig schoon zodat ze weer soepel werken en er verzorgd uitzien.</p></div>
+            <div class="service-card"><div class="service-icon">&#128204;</div><h3>Raamfolie &amp; Zonwering</h3><p>Professioneel aanbrengen van raamfolie voor privacy, zonwering of decoratie. Ook anti-inkijk en veiligheidsfolie voor woningen en kantoren.</p></div>
+            <div class="service-card"><div class="service-icon">&#9999;&#65039;</div><h3>Belettering &amp; Stickers</h3><p>Geef uw etalage of bedrijfswagen een professionele look met op maat gemaakte belettering, stickers en raamreclame.</p></div>
+        </div>
+    </div>
+</section>
+<section id="waarom">
+    <div class="container">
+        <h2 class="section-title">Waarom Glazenwasser Gent?</h2>
+        <p class="section-subtitle">Uw lokale specialist — altijd dichtbij, altijd betrouwbaar.</p>
+        <div class="why-grid">
+            <div class="why-card"><div class="why-number">1</div><div><h3>Alles onder één dak</h3><p>Ruitenreiniging, dakgoten, raamfolie én belettering — u hoeft maar bij één partner aan te kloppen.</p></div></div>
+            <div class="why-card"><div class="why-number">2</div><div><h3>Professioneel materiaal</h3><p>Wij werken met osmosewater en professionele telescoopstangen voor een streeploos resultaat zonder chemicaliën.</p></div></div>
+            <div class="why-card"><div class="why-number">3</div><div><h3>Flexibele planning</h3><p>Eenmalig of op regelmatige basis — wij passen ons aan uw schema aan. Online boeken, 7 dagen per week.</p></div></div>
+            <div class="why-card"><div class="why-number">4</div><div><h3>Transparante prijzen</h3><p>Geen verrassingen. U krijgt een duidelijke offerte vooraf, inclusief alle kosten. Gratis en vrijblijvend.</p></div></div>
+        </div>
+    </div>
+</section><section id="prijzen" class="pricing-section">
+    <div class="container">
+        <h2 class="section-title">Indicatieve Prijzen</h2>
+        <p class="section-subtitle">Transparant en eerlijk. Exacte prijs afhankelijk van uw situatie.</p>
+        <div class="pricing-table">
+            <table>
+                <thead><tr><th>Dienst</th><th>Vanaf</th></tr></thead>
+                <tbody>
+                    <tr><td>Ramen wassen woning (standaard)</td><td class="price">&euro;3 - &euro;5 / raam</td></tr>
+                    <tr><td>Ramen wassen appartement</td><td class="price">&euro;40 - &euro;80</td></tr>
+                    <tr><td>Kantoor / winkelruimte</td><td class="price">Op maat</td></tr>
+                    <tr><td>Dakgoten reinigen</td><td class="price">&euro;4 - &euro;8 / lm</td></tr>
+                    <tr><td>Rolluiken reinigen</td><td class="price">&euro;8 - &euro;15 / stuk</td></tr>
+                    <tr><td>Raamfolie aanbrengen</td><td class="price">Op maat</td></tr>
+                    <tr><td>Belettering / stickers</td><td class="price">Op maat</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="pricing-note">Alle prijzen zijn indicatief en inclusief BTW. Vraag een gratis offerte aan voor een exacte prijs.</p>
+    </div>
+</section>
+<section id="reviews">
+    <div class="container">
+        <h2 class="section-title">Wat Onze Klanten Zeggen</h2>
+        <p class="section-subtitle">Beoordeeld door honderden tevreden klanten in Gent.</p>
+        <div class="reviews-grid">
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Al jaren onze vaste ruitenwasser. Altijd stipt op tijd en de ramen zijn telkens weer perfect. Aanrader voor iedereen in Gent!"</p><div class="review-author">Marc V. — Sint-Amandsberg</div></div>
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Zeer professioneel en vriendelijk. Ze hebben ook meteen onze dakgoten meegenomen. Prijs-kwaliteit is top."</p><div class="review-author">Sofie D. — Ledeberg</div></div>
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="review-text">"Goede service voor ons kantoorgebouw. Komen elke maand langs zonder dat we eraan moeten denken. Flexibel en betrouwbaar."</p><div class="review-author">Peter K. — Gent Centrum</div></div>
+        </div>
+    </div>
+</section><section class="cta-section">
+    <div class="container" style="padding: 2rem 0;">
+        <h2 class="section-title">Klaar voor stralend schone ramen?</h2>
+        <p class="section-subtitle">Vraag vandaag nog een gratis en vrijblijvende offerte aan. Wij reageren binnen 24 uur.</p>
+        <a href="#contact" class="btn-primary" style="font-size: 1.1rem; padding: 1.1rem 2.5rem;">Gratis Offerte Aanvragen &rarr;</a>
+    </div>
+</section>
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact &amp; Offerte</h2>
+        <p class="section-subtitle">Vul het formulier in of neem rechtstreeks contact met ons op.</p>
+        <div class="contact-grid">
+            <form onsubmit="event.preventDefault(); alert('Dit is een demo-site. In de echte versie wordt dit formulier gekoppeld aan uw e-mail of CRM.');">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group"><label>Voornaam *</label><input type="text" placeholder="Uw voornaam" required></div>
+                    <div class="form-group"><label>Achternaam *</label><input type="text" placeholder="Uw achternaam" required></div>
+                </div>
+                <div class="form-group"><label>E-mail *</label><input type="email" placeholder="uw@email.be" required></div>
+                <div class="form-group"><label>Telefoon</label><input type="tel" placeholder="04XX XX XX XX"></div>
+                <div class="form-group"><label>Gewenste dienst</label>
+                    <select>
+                        <option>Ruitenreiniging (particulier)</option><option>Ruitenreiniging (zakelijk)</option>
+                        <option>Uithangborden / gevelreclame</option><option>Dakgoten reinigen</option>
+                        <option>Rolluiken reinigen</option><option>Raamfolie aanbrengen</option>
+                        <option>Belettering / stickers</option><option>Combinatie / Andere</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Bericht</label><textarea rows="4" placeholder="Vertel ons meer over uw situatie (aantal ramen, verdiepingen, frequentie...)"></textarea></div>
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Verstuur Offerte-aanvraag</button>
+            </form>
+            <div class="contact-info-block">
+                <h3>Rechtstreeks contact</h3>
+                <div class="contact-detail"><div class="icon">&#128231;</div><div><strong>E-mail</strong><br><a href="mailto:info@ruitenwasser.gent" style="color: var(--primary); text-decoration: none;">info@ruitenwasser.gent</a></div></div>
+                <div class="contact-detail"><div class="icon">&#128205;</div><div><strong>Regio</strong><br>Gent en omstreken</div></div>                <div class="contact-detail"><div class="icon">&#128337;</div><div><strong>Bereikbaar</strong><br>Ma - Za: 08:00 - 18:00</div></div>
+                <div style="margin-top: 2rem; padding: 1.5rem; background: var(--primary-light); border-radius: var(--radius);">
+                    <strong style="color: var(--primary);">Werkgebied</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--text-light);">Gent, Ledeberg, Gentbrugge, Sint-Amandsberg, Wondelgem, Mariakerke, Drongen, Merelbeke, Destelbergen, Lochristi, Melle en omstreken.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="footer-inner">
+        <div>
+            <div class="footer-logo">Glazenwasser Gent</div>
+            <p style="max-width: 300px;">Uw totaalpartner voor ruitenreiniging, gevelreclame, dakgoten, raamfolie en belettering in Gent en omstreken.</p>
+        </div>
+        <div>
+            <h4>Diensten</h4>
+            <ul>
+                <li><a href="#diensten">Ruitenreiniging</a></li>
+                <li><a href="#diensten">Gevelreclame</a></li>
+                <li><a href="#diensten">Dakgoten</a></li>
+                <li><a href="#diensten">Raamfolie &amp; Belettering</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <ul>
+                <li><a href="mailto:info@ruitenwasser.gent">info@ruitenwasser.gent</a></li>
+                <li>Gent en omstreken</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Glazenwasser Gent — Alle rechten voorbehouden</p></div>
+</footer>
+<div style="height: 60px;"></div>
+</body>
+</html>
